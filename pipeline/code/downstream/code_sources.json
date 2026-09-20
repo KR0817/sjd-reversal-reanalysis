@@ -1,0 +1,58 @@
+[
+  {
+    "source": "work/publication_bootstrap_v1/summarize_bootstrap.py",
+    "source_sha256": "be283786585a00dbebd540683b83506d6376efc7e5974941179452749634103e",
+    "snapshot": "snapshots/work/publication_bootstrap_v1/summarize_bootstrap.py",
+    "snapshot_sha256": "be283786585a00dbebd540683b83506d6376efc7e5974941179452749634103e",
+    "destination": "work/publication_bootstrap_v1/summarize_bootstrap.py",
+    "adaptation": "Byte-identical source snapshot"
+  },
+  {
+    "source": "work/publication_mixture_v1/analyze.py",
+    "source_sha256": "db39b9a463ff6f39d7e352f7d7d6269fad779cdce904ac34c03e23362762ce63",
+    "snapshot": "snapshots/work/publication_mixture_v1/analyze.py",
+    "snapshot_sha256": "db39b9a463ff6f39d7e352f7d7d6269fad779cdce904ac34c03e23362762ce63",
+    "destination": "work/publication_mixture_v1/analyze.py",
+    "adaptation": "Byte-identical source snapshot"
+  },
+  {
+    "source": "work/publication_mixture_v1/Tech-Spec.md",
+    "source_sha256": "9d4ecf7d8110d8882c79a47c48720cc3e139dbe5122d2d728afb78f1cfa849c0",
+    "snapshot": "snapshots/work/publication_mixture_v1/Tech-Spec.md",
+    "snapshot_sha256": "9d4ecf7d8110d8882c79a47c48720cc3e139dbe5122d2d728afb78f1cfa849c0",
+    "destination": "work/publication_mixture_v1/Tech-Spec.md",
+    "adaptation": "Byte-identical source snapshot"
+  },
+  {
+    "source": "work/publication_axis_v1/export_inputs.R",
+    "source_sha256": "aee1cdb8adf3123ee0185c9ddc375cfa1fbe0598180136a5ca785f6f709c0881",
+    "snapshot": "snapshots/work/publication_axis_v1/export_inputs.R",
+    "snapshot_sha256": "a25e8d6702701d9bd95df6da281f2ded094d07b8ffbbe16359f90b5b8d14faec",
+    "destination": "work/publication_axis_v1/export_inputs.R",
+    "adaptation": "Removed historical library-path injection only; inherited isolated environment"
+  },
+  {
+    "source": "work/publication_axis_v1/analyze.py",
+    "source_sha256": "9b694e1a6cc043e73450a9b94157102f696e5b6304ad07f526f4d5a26e7710eb",
+    "snapshot": "snapshots/work/publication_axis_v1/analyze.py",
+    "snapshot_sha256": "9b694e1a6cc043e73450a9b94157102f696e5b6304ad07f526f4d5a26e7710eb",
+    "destination": "work/publication_axis_v1/analyze.py",
+    "adaptation": "Byte-identical source snapshot"
+  },
+  {
+    "source": "work/publication_axis_v1/Tech-Spec.md",
+    "source_sha256": "3faa823bd8540c055837d8388f50eaa8e2ded04991c468c9aadc869bd87a7bfd",
+    "snapshot": "snapshots/work/publication_axis_v1/Tech-Spec.md",
+    "snapshot_sha256": "3faa823bd8540c055837d8388f50eaa8e2ded04991c468c9aadc869bd87a7bfd",
+    "destination": "work/publication_axis_v1/Tech-Spec.md",
+    "adaptation": "Byte-identical source snapshot"
+  },
+  {
+    "source": "outputs/manuscript_v1/code/figures.R",
+    "source_sha256": "378fe21ab697146d38c2fce752a009b411f65541e6a0086b4a38522f2ef80cf8",
+    "snapshot": "snapshots/outputs/manuscript_v1/code/figures.R",
+    "snapshot_sha256": "378fe21ab697146d38c2fce752a009b411f65541e6a0086b4a38522f2ef80cf8",
+    "destination": "outputs/manuscript_v1/code/figures.R",
+    "adaptation": "Byte-identical source snapshot"
+  }
+]

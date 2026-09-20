@@ -1,0 +1,57 @@
+--- historical/reproduce_arrays.R
++++ upstream/reproduce_arrays.R
+@@ -1,7 +1,7 @@
+ args <- commandArgs(trailingOnly=TRUE)
+ if(length(args)!=2) stop('Usage: Rscript reproduce_arrays.R config.json output_directory')
+ cfg <- normalizePath(args[1],mustWork=TRUE)
+-out <- args[2]
++out <- chartr(intToUtf8(92),'/',args[2])
+ if(dir.exists(out) && length(list.files(out,all.files=TRUE,no..=TRUE))) stop('Refusing nonempty output directory')
+ if(!requireNamespace('jsonlite',quietly=TRUE)) stop('jsonlite must be installed in configured R_LIBS_USER')
+ c <- jsonlite::fromJSON(cfg)
+@@ -24,7 +24,7 @@
+   stopifnot(!anyDuplicated(ids),setequal(ids,meta$sample_id))
+   fp <- fp[match(meta$sample_id,ids)]
+   # Always reprocess CEL files; never read a cached ExpressionSet.
+-  eset <- justRMA(filenames=fp,verbose=TRUE)
++  eset <- justRMA(filenames=basename(fp),celfile.path=cel,verbose=TRUE)
+   x <- exprs(eset);colnames(x)<-meta$sample_id
+   stopifnot(nrow(x)==54675,ncol(x)==expected,all(is.finite(x)))
+   saveRDS(x,file.path(out,paste0(name,'_RMA.rds')))
+@@ -45,34 +45,24 @@
+ frozen <- read.csv(c$paths$probe_selection)
+ stopifnot(identical(ann$gene_symbol,frozen$gene_symbol),identical(ann$probe_id,frozen$probe_id))
+ write.csv(ann,file.path(out,'gene_probe_selection.csv'),row.names=FALSE)
+-checks <- list(probe_selection_identical=TRUE,selected_genes=nrow(ann))
++checks <- list(probe_selection_identical=TRUE,selected_genes=nrow(ann),historical_matrix_comparisons='NOT_RUN_NO_REFERENCE')
+ for(name in c('bulk','external')) {
+   z <- if(name=='bulk')bulk else external
+   y <- z$x[ann$probe_id,,drop=FALSE];rownames(y)<-ann$gene_symbol
+   saveRDS(y,file.path(out,paste0(name,'_gene_expression.rds')))
+-  old <- readRDS(c$paths[[paste0(name,'_reference_expression')]])
+-  stopifnot(identical(dimnames(y),dimnames(old)))
+-  gene_err <- max(abs(y-old));stopifnot(gene_err<1e-8)
+   if(name=='bulk') {
+     keep <- z$meta$group %in% c('pSS','Sicca')
+     md <- transform(z$meta[keep,],group=factor(group,levels=c('Sicca','pSS')),batch=factor(batch))
+     design <- model.matrix(~batch+group,md)
+-    oldrma <- readRDS(c$paths$bulk_reference_RMA)
+   } else {
+     keep <- tolower(as.character(z$meta$include_primary))=='true'
+     md <- transform(z$meta[keep,],group=factor(group,levels=c('non_SS','SS')))
+     design <- model.matrix(~group,md)
+-    oldrma <- exprs(readRDS(c$paths$external_reference_RMA));colnames(oldrma)<-z$meta$sample_id
+   }
+-  stopifnot(identical(dimnames(z$x),dimnames(oldrma)))
+-  rma_err <- max(abs(z$x-oldrma));stopifnot(rma_err<1e-8)
+   fit <- lmFit(y[,keep,drop=FALSE],design)
+   effect <- fit$coefficients[,ncol(design)]
+-  reference <- read.csv(c$paths[[paste0(name,'_reference_effect')]])
+-  stopifnot(identical(names(effect),reference$gene_symbol))
+-  effect_err <- max(abs(effect-reference$logFC));stopifnot(effect_err<1e-8)
+   write.csv(data.frame(gene_symbol=names(effect),logFC=unname(effect)),file.path(out,paste0(name,'_primary_effect.csv')),row.names=FALSE)
+-  checks[[name]] <- list(source_samples=ncol(y),primary_samples=sum(keep),genes=nrow(y),RMA_entries=length(z$x),gene_entries=length(y),max_RMA_error=rma_err,max_gene_error=gene_err,max_primary_logFC_error=effect_err,design_rank=qr(design)$rank)
++  checks[[name]] <- list(source_samples=ncol(y),primary_samples=sum(keep),genes=nrow(y),RMA_entries=length(z$x),gene_entries=length(y),design_rank=qr(design)$rank)
+ }
+ checks$elapsed_seconds <- unname(proc.time()[3]-start)
+ checks$source <- 'Reprocessed original CEL archives; fixed manifests and annotation; no cached RMA input to computation'

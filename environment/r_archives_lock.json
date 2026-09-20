@@ -1,0 +1,317 @@
+[
+  {
+    "package": "affy",
+    "version": "1.88.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/affy_1.88.0.zip",
+    "sha256": "31a76077a527e2f8bc1ebb18a3b414ef852382eaa839d8e33545c545e8a915b8",
+    "status": "downloaded"
+  },
+  {
+    "package": "affyio",
+    "version": "1.80.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/affyio_1.80.0.zip",
+    "sha256": "646d5dfe814d1a1846ee0bdeece23fa56f9bcc1a39bc9987c1d0c26bd2ebed36",
+    "status": "downloaded"
+  },
+  {
+    "package": "hgu133plus2cdf",
+    "version": "2.18.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/data/annotation/src/contrib/hgu133plus2cdf_2.18.0.tar.gz",
+    "sha256": "29f504f0133a0e18c096c8104999db63fcacdff7e86b8a9035318b4d59ddc90e",
+    "status": "downloaded"
+  },
+  {
+    "package": "AnnotationDbi",
+    "version": "1.72.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/AnnotationDbi_1.72.0.zip",
+    "sha256": "ec11077fb803545bc15e1dc1eaab88cd149939747dc31c89d7fbd8895fe83c70",
+    "status": "downloaded"
+  },
+  {
+    "package": "Biobase",
+    "version": "2.70.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/Biobase_2.70.0.zip",
+    "sha256": "4359e3764b92fd51c154402d48c932bc94cb2702bb862bf5c88c3df1144551fc",
+    "status": "downloaded"
+  },
+  {
+    "package": "BiocGenerics",
+    "version": "0.56.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/BiocGenerics_0.56.0.zip",
+    "sha256": "b17311e8220716a728f93d3261750075ba6051ebe8d265953d7901e1fbe6070a",
+    "status": "downloaded"
+  },
+  {
+    "package": "BiocManager",
+    "version": "1.30.27",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/BiocManager_1.30.27.zip",
+    "sha256": "469415c306c7720e30c60a234262ce3fac9fed676dbaa0a1e4aee36129c1bfe0",
+    "status": "downloaded"
+  },
+  {
+    "package": "Biostrings",
+    "version": "2.78.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/Biostrings_2.78.0.zip",
+    "sha256": "74865288934daf42ff3c98ce1fc5010da7ba23acd1b2baf8bb85aa0931728aa9",
+    "status": "downloaded"
+  },
+  {
+    "package": "DBI",
+    "version": "1.3.0",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/DBI_1.3.0.zip",
+    "sha256": "b4600e81ccc40626870ccba688b0e0547724b2185da280cffdde8baaa46be5b1",
+    "status": "downloaded"
+  },
+  {
+    "package": "IRanges",
+    "version": "2.44.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/IRanges_2.44.0.zip",
+    "sha256": "de6de1675948472c8732fb78d02f824f94c2b5a2e9adec82fb858400fd0b1e65",
+    "status": "downloaded"
+  },
+  {
+    "package": "KEGGREST",
+    "version": "1.50.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/KEGGREST_1.50.0.zip",
+    "sha256": "e0c716a9b1842fa5446f8a59ff3d45a1640ad9255898c2cf9ac4860e1e5bada7",
+    "status": "downloaded"
+  },
+  {
+    "package": "R6",
+    "version": "2.6.1",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/R6_2.6.1.zip",
+    "sha256": "de9e7a6891048964b3772299414903768905e4958e6f1211ee95502f7af41d96",
+    "status": "downloaded"
+  },
+  {
+    "package": "RSQLite",
+    "version": "3.53.3",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/RSQLite_3.53.3.zip",
+    "sha256": "b994525b78c15d456465bbe2cee3ef4c018ccad414e8a5e1a1d5f1edc379d15a",
+    "status": "downloaded"
+  },
+  {
+    "package": "S4Vectors",
+    "version": "0.48.1",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/S4Vectors_0.48.1.zip",
+    "sha256": "7b48fa22300ba0b4ef82feded1207750dcb312c1d8475f95c1b8376622cd21d0",
+    "status": "downloaded"
+  },
+  {
+    "package": "Seqinfo",
+    "version": "1.0.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/Seqinfo_1.0.0.zip",
+    "sha256": "83c89bb9d0bebe7e96143147539cf961f43cd562d14962eed32dcaf6fdd7642f",
+    "status": "downloaded"
+  },
+  {
+    "package": "XVector",
+    "version": "0.50.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/XVector_0.50.0.zip",
+    "sha256": "98561702f300152808dd7cfffcb634af78295e923618773b51dbad9bfc422714",
+    "status": "downloaded"
+  },
+  {
+    "package": "askpass",
+    "version": "1.2.1",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/askpass_1.2.1.zip",
+    "sha256": "5e4c608e789a12406bd2eaacc5ee0e46352cd3718c7e7ce45435057baef61555",
+    "status": "downloaded"
+  },
+  {
+    "package": "bit",
+    "version": "4.6.0",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/bit_4.6.0.zip",
+    "sha256": "0ec2262688f364060869c7d9c3ed6cba5369b9e1ce1d5e8fb2149dd9c35e8f3e",
+    "status": "downloaded"
+  },
+  {
+    "package": "bit64",
+    "version": "4.8.2",
+    "requested_url": "https://cran.r-project.org/src/contrib/Archive/bit64/bit64_4.8.2.tar.gz",
+    "sha256": "be5907acc6ebc389e9fb3fb6760b07ca4ee9c6da2fe1c286277bc67b9af5db9f",
+    "status": "downloaded"
+  },
+  {
+    "package": "blob",
+    "version": "1.3.0",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/blob_1.3.0.zip",
+    "sha256": "1f23cb628b75bfa7883afd3507671468d3c5ccf2f6bff3155f09607ee55e651d",
+    "status": "downloaded"
+  },
+  {
+    "package": "cachem",
+    "version": "1.1.0",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/cachem_1.1.0.zip",
+    "sha256": "d486c403c381252b0d71af05897e29273521c809a5072fb12c9f585572a5437c",
+    "status": "downloaded"
+  },
+  {
+    "package": "cli",
+    "version": "3.6.6",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/cli_3.6.6.zip",
+    "sha256": "53e25826c976fb004df84ff0f9cccce0fea4b165ea18a6be5e3080b2e53203bc",
+    "status": "downloaded"
+  },
+  {
+    "package": "cpp11",
+    "version": "0.5.5",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/cpp11_0.5.5.zip",
+    "sha256": "1ad7dd1a935733965469990b976dc9dbe1138304ad0d304de056a29ad7ea5ee0",
+    "status": "downloaded"
+  },
+  {
+    "package": "crayon",
+    "version": "1.5.3",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/crayon_1.5.3.zip",
+    "sha256": "35c5674c04bf7cda8736bd9c0992ba880b7f36913315bf284f8cb45cd591cb5c",
+    "status": "downloaded"
+  },
+  {
+    "package": "curl",
+    "version": "7.1.0",
+    "requested_url": "https://cran.r-project.org/src/contrib/Archive/curl/curl_7.1.0.tar.gz",
+    "sha256": "74f079b6306acc18fbe60c18dbaac805703fb6579e6ab398f3437377695fd8a9",
+    "status": "downloaded"
+  },
+  {
+    "package": "digest",
+    "version": "0.6.39",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/digest_0.6.39.zip",
+    "sha256": "0dd7cd4ddb3975ced020feba1fe98f04877e7b809dfbeab9da4edee836c407ce",
+    "status": "downloaded"
+  },
+  {
+    "package": "edgeR",
+    "version": "4.8.2",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/edgeR_4.8.2.zip",
+    "sha256": "10b178b5711df31f4c194469b978f367be2b99abea5554fb67250bf994ede328",
+    "status": "downloaded"
+  },
+  {
+    "package": "fastmap",
+    "version": "1.2.0",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/fastmap_1.2.0.zip",
+    "sha256": "72b0a9c9364cc96793c2cdea197b535ce7470d2b84748f6d027aa61474fbe32e",
+    "status": "downloaded"
+  },
+  {
+    "package": "generics",
+    "version": "0.1.4",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/generics_0.1.4.zip",
+    "sha256": "92ed024cfac95574310eeb2a04f004acfc2670e112a4b6a1baf12da688686944",
+    "status": "downloaded"
+  },
+  {
+    "package": "glue",
+    "version": "1.8.1",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/glue_1.8.1.zip",
+    "sha256": "cf00a0d52a83542f8b4577298335cd20167415d3e49cac7d9f480e33e8551846",
+    "status": "downloaded"
+  },
+  {
+    "package": "httr",
+    "version": "1.4.8",
+    "requested_url": "https://cran.r-project.org/src/contrib/Archive/httr/httr_1.4.8.tar.gz",
+    "sha256": "62acf6759814f0a2923d18904971e16e01d6147419ceb816dac02113fc3e09f8",
+    "status": "downloaded"
+  },
+  {
+    "package": "jsonlite",
+    "version": "2.0.0",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/jsonlite_2.0.0.zip",
+    "sha256": "d26446ef02b3d28eb68dcffc2b4438134922657d9680f101b08d6e3d1b9c83bd",
+    "status": "downloaded"
+  },
+  {
+    "package": "lifecycle",
+    "version": "1.0.5",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/lifecycle_1.0.5.zip",
+    "sha256": "0ba561dff072015c57bb66d8f71182e97448519d1d3cce5d335a0d93385ad0d3",
+    "status": "downloaded"
+  },
+  {
+    "package": "limma",
+    "version": "3.66.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/limma_3.66.0.zip",
+    "sha256": "ae2e78a88050244dd1e04a780092b59621a91d12a9ef358f0b09bbf64e41f5ed",
+    "status": "downloaded"
+  },
+  {
+    "package": "locfit",
+    "version": "1.5-9.12",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/locfit_1.5-9.12.zip",
+    "sha256": "61c0a92bf76d4a529d81ed283b8856ae99d24804fb5b9303095555741ce0fe81",
+    "status": "downloaded"
+  },
+  {
+    "package": "memoise",
+    "version": "2.0.1",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/memoise_2.0.1.zip",
+    "sha256": "dd24d76ed693df9940445a01c098e1817d7b2e9244a32341aa5797734a7fff81",
+    "status": "downloaded"
+  },
+  {
+    "package": "mime",
+    "version": "0.13",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/mime_0.13.zip",
+    "sha256": "be4b24390fe9238ff2c68b397269c637bf1b127f7de5d1e0474aec5ff10a4a1b",
+    "status": "downloaded"
+  },
+  {
+    "package": "openssl",
+    "version": "2.4.2",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/openssl_2.4.2.zip",
+    "sha256": "81b353e81938a2b5f1aa77a99b17abe07848b66cb1b24f0f7c76b3dedb19952b",
+    "status": "downloaded"
+  },
+  {
+    "package": "pkgconfig",
+    "version": "2.0.3",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/pkgconfig_2.0.3.zip",
+    "sha256": "d3efca7be8c0a454b2181bf25bd4aa010460068dedc5b48ec6601352e91e5cfe",
+    "status": "downloaded"
+  },
+  {
+    "package": "png",
+    "version": "0.1-9",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/png_0.1-9.zip",
+    "sha256": "8421c6db45feedf966e659013106a0626671c0072d314db8ebec0e7b0f226015",
+    "status": "downloaded"
+  },
+  {
+    "package": "preprocessCore",
+    "version": "1.72.0",
+    "requested_url": "https://bioconductor.org/packages/3.22/bioc/bin/windows/contrib/4.5/preprocessCore_1.72.0.zip",
+    "sha256": "d69f227ebff8b9cad4d259ef97eff575e296830a632b5d9c1ead8039a8f7ba99",
+    "status": "downloaded"
+  },
+  {
+    "package": "rlang",
+    "version": "1.3.0",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/rlang_1.3.0.zip",
+    "sha256": "25a428e0a72be315ccfae59a860d200392bd4b0306469c4f342c3de50c1758aa",
+    "status": "downloaded"
+  },
+  {
+    "package": "statmod",
+    "version": "1.5.2",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/statmod_1.5.2.zip",
+    "sha256": "22eec3dd1c59001867c9493e0c1b2753ecf5c6634f37545c9c35e4241a45ce03",
+    "status": "downloaded"
+  },
+  {
+    "package": "vctrs",
+    "version": "0.7.3",
+    "requested_url": "https://cran.r-project.org/bin/windows/contrib/4.5/vctrs_0.7.3.zip",
+    "sha256": "c8805105e9fe2d93cc3697047f41a44d2618b90d2d9a8604ecda25add626e437",
+    "status": "downloaded"
+  },
+  {
+    "package": "libcurl-build-bundle",
+    "version": "8.14.1",
+    "requested_url": "https://github.com/r-windows/bundles/releases/download/curl-8.14.1/curl-8.14.1-ucrt-x86_64.tar.xz",
+    "sha256": "da31bdb4e3d018f9cb84e032ee2255d3018dff13434b41db3aadf0cefd90a2d2",
+    "status": "downloaded"
+  }
+]

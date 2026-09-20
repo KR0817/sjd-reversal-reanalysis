@@ -1,0 +1,53 @@
+{
+  "discovery_expression.rds": {
+    "sha256": "dfe8c87a2adc3f3d687dd1ec0644905e4593d8fc577b968a9e273791a7b4705b",
+    "bytes": 7432246
+  },
+  "discovery_samples.csv": {
+    "sha256": "75ed7df23a84147d2d3288e6011354a037f4dad59a36d4d9661fc06f9d11726b",
+    "bytes": 10089
+  },
+  "donor_total_counts.tsv.gz": {
+    "sha256": "0a913d1548d0149e590b9e2dd2541bbf6e8f129cdbdc50d27ca7287d7ad84aa3",
+    "bytes": 802609,
+    "decoded_sha256": "98986dd14aeee5daa1f80439780fb719155cea0f96af7e02e11a58517a280261",
+    "gzip_mtime": 1789924359,
+    "gzip_level": 9,
+    "gzip_filename": "donor_total_counts.tsv",
+    "gzip_os": 255
+  },
+  "donor_type_counts.tsv.gz": {
+    "sha256": "e0c95ee565b2ffd3893fa1ce1a8f9a1cd39a240f237ce728450d0bcdf5c55655",
+    "bytes": 4626810,
+    "decoded_sha256": "42a81624bec3185a249aedc6bc2ef66576eec3468f33a061ee37f29e4f9ef8d2",
+    "gzip_mtime": 1789924347,
+    "gzip_level": 9,
+    "gzip_filename": "SG_pseudobulk_counts.tsv",
+    "gzip_os": 255
+  },
+  "donor_type_samples.csv": {
+    "sha256": "1e19d596edec7a81a2d1e8b6b9135f65029d8f9b222e0a6f4bf8f290f8042099",
+    "bytes": 13823
+  },
+  "drug_effects.csv.gz": {
+    "sha256": "76d49971d7c3c45067b8650f6f81be4a085b13fb6c8509868d3a340fb92186fb",
+    "bytes": 28580250,
+    "decoded_sha256": "c2234e1d1c578010cf95059883f2b707c1554f24dcba31823ea5472334fb4a06",
+    "gzip_mtime": 1789924540,
+    "gzip_level": 9,
+    "gzip_filename": "drug_effects.csv",
+    "gzip_os": 255
+  },
+  "external_expression.rds": {
+    "sha256": "f51ef71a658677459a4ee5970bf471ac680fcb062132396748df6a904def873d",
+    "bytes": 2305320
+  },
+  "external_samples.csv": {
+    "sha256": "d258637b1843c07dc109759de7471d65d9f4adb7ba08e6c52239b5845d2469df",
+    "bytes": 4540
+  },
+  "historical_gene_lock.json": {
+    "sha256": "2e40d77463ce93095861ff90cfebcb69750f9dfd56d684c0a46cd6161f5d574f",
+    "bytes": 209604
+  }
+}

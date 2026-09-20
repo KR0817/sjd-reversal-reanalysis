@@ -1,0 +1,11 @@
+AGENTS.md
+MEMORY.md
+__pycache__/
+*.pyc
+/raw/
+/run/
+/runtime/
+/work/
+/sources/
+pipeline/inputs/*
+!pipeline/inputs/README.md

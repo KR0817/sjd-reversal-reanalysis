@@ -1,0 +1,12 @@
+[
+  {
+    "source": "work/publication_mixture_v1/verify.py",
+    "sha256": "2f3dc725c109d2f79c34ef6a6cfc26b612302760b0867e12184047fb515c249b",
+    "scope": "Reference weight amplification loop only; historical archive checks excluded"
+  },
+  {
+    "source": "work/publication_axis_v1/build_report.py",
+    "sha256": "e97140e74bd3ec040394b639fb1deec36240c9619cece6e6e783975782f21549",
+    "scope": "Catalpol label-score export only; report narrative excluded"
+  }
+]

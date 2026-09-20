@@ -1,0 +1,26 @@
+[
+  {
+    "filename": "GSE40611_RAW.tar",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE40nnn/GSE40611/suppl/GSE40611_RAW.tar",
+    "bytes": 218449920,
+    "sha256": "299826e18079595510e3254c9bcbae90898cfb9a8fea7d185f7afee6bbc5e40f"
+  },
+  {
+    "filename": "GSE23117_RAW.tar",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE23nnn/GSE23117/suppl/GSE23117_RAW.tar",
+    "bytes": 73072640,
+    "sha256": "d2952e9f993e506046dbc7bd493a21ed0baf4b551ce4d06e8b5e0c914219a706"
+  },
+  {
+    "filename": "GPL570.annot.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz",
+    "bytes": 8471521,
+    "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+  },
+  {
+    "filename": "SG_annotated.h5ad",
+    "url": "https://zenodo.org/api/records/10884425/files/SG_annotated.h5ad/content",
+    "bytes": 3146830229,
+    "sha256": "e72489f143878cd42a1eb69df1aef54e7978af31b06542320c312194c58aabef"
+  }
+]

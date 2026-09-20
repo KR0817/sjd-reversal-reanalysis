@@ -1,0 +1,35 @@
+args <- commandArgs(trailingOnly=TRUE)
+if(length(args)!=4L) stop('Usage: install_r.R DOWNLOAD_DIR LIBRARY_DIR TARGET_CSV SOURCE_STAGE')
+downloads <- normalizePath(args[1],winslash='/',mustWork=TRUE)
+lib <- args[2]
+target_file <- normalizePath(args[3],winslash='/',mustWork=TRUE)
+stage <- args[4]
+if(dir.exists(lib)) stop('Refusing existing R library target')
+if(dir.exists(stage)) stop('Refusing existing source staging directory')
+dir.create(lib,recursive=TRUE)
+.libPaths(c(lib,.Library),include.site=FALSE)
+archives <- list.files(downloads,pattern='[.]zip$',full.names=TRUE)
+stopifnot(length(archives)==40L)
+install.packages(archives,repos=NULL,type='win.binary',lib=lib)
+install.packages(file.path(downloads,'bit64_4.8.2.tar.gz'),repos=NULL,type='source',lib=lib)
+stopifnot(requireNamespace('bit64',quietly=TRUE))
+dir.create(stage,recursive=TRUE)
+utils::untar(file.path(downloads,'curl_7.1.0.tar.gz'),exdir=stage)
+deps <- file.path(stage,'curl/.deps')
+dir.create(deps,recursive=TRUE)
+utils::untar(file.path(downloads,'curl-8.14.1-ucrt-x86_64.tar.xz'),exdir=deps)
+child <- list.dirs(deps,recursive=FALSE,full.names=TRUE)
+stopifnot(length(child)==1L,file.rename(child,file.path(deps,'libcurl')))
+install.packages(file.path(stage,'curl'),repos=NULL,type='source',lib=lib)
+stopifnot(requireNamespace('curl',quietly=TRUE))
+for(p in c('httr_1.4.8','hgu133plus2cdf_2.18.0')) {
+  install.packages(file.path(downloads,paste0(p,'.tar.gz')),repos=NULL,type='source',lib=lib)
+  stopifnot(requireNamespace(sub('_.*','',p),quietly=TRUE))
+}
+target <- read.csv(target_file,stringsAsFactors=FALSE)
+for(p in target$Package) {
+  loadNamespace(p)
+  stopifnot(packageDescription(p)$Version==target$Version[match(p,target$Package)])
+  stopifnot(normalizePath(dirname(find.package(p)),winslash='/')==normalizePath(lib,winslash='/'))
+}
+cat('ALL_44_PACKAGES_FRESHLY_INSTALLED_AND_VERIFIED\n')

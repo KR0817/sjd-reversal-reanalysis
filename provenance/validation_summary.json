@@ -1,0 +1,132 @@
+{
+  "status": "PASS_PUBLIC_ADAPTERS_AND_FROZEN_INPUT_IDENTITY",
+  "date": "2026-09-21",
+  "unchanged_pipeline_code_and_fixture_files": 39,
+  "input_identities": [
+    {
+      "input": "discovery_expression.rds",
+      "sha256": "dfe8c87a2adc3f3d687dd1ec0644905e4593d8fc577b968a9e273791a7b4705b",
+      "bytes": 7432246,
+      "identity": "exact"
+    },
+    {
+      "input": "discovery_samples.csv",
+      "sha256": "75ed7df23a84147d2d3288e6011354a037f4dad59a36d4d9661fc06f9d11726b",
+      "bytes": 10089,
+      "identity": "exact"
+    },
+    {
+      "input": "donor_total_counts.tsv.gz",
+      "sha256": "0a913d1548d0149e590b9e2dd2541bbf6e8f129cdbdc50d27ca7287d7ad84aa3",
+      "bytes": 802609,
+      "identity": "exact"
+    },
+    {
+      "input": "donor_type_counts.tsv.gz",
+      "sha256": "e0c95ee565b2ffd3893fa1ce1a8f9a1cd39a240f237ce728450d0bcdf5c55655",
+      "bytes": 4626810,
+      "identity": "exact"
+    },
+    {
+      "input": "donor_type_samples.csv",
+      "sha256": "1e19d596edec7a81a2d1e8b6b9135f65029d8f9b222e0a6f4bf8f290f8042099",
+      "bytes": 13823,
+      "identity": "exact"
+    },
+    {
+      "input": "drug_effects.csv.gz",
+      "sha256": "76d49971d7c3c45067b8650f6f81be4a085b13fb6c8509868d3a340fb92186fb",
+      "bytes": 28580250,
+      "identity": "exact"
+    },
+    {
+      "input": "external_expression.rds",
+      "sha256": "f51ef71a658677459a4ee5970bf471ac680fcb062132396748df6a904def873d",
+      "bytes": 2305320,
+      "identity": "exact"
+    },
+    {
+      "input": "external_samples.csv",
+      "sha256": "d258637b1843c07dc109759de7471d65d9f4adb7ba08e6c52239b5845d2469df",
+      "bytes": 4540,
+      "identity": "exact"
+    },
+    {
+      "input": "historical_gene_lock.json",
+      "sha256": "2e40d77463ce93095861ff90cfebcb69750f9dfd56d684c0a46cd6161f5d574f",
+      "bytes": 209604,
+      "identity": "exact"
+    }
+  ],
+  "upstream_run": {
+    "location": "Separate directory outside the source project",
+    "source_files": "Four cached public source files, all SHA-256 checked; no fresh CEL/H5AD download in this run",
+    "array_source_samples": [
+      49,
+      15
+    ],
+    "array_primary_samples": [
+      31,
+      7
+    ],
+    "single_cell_cells": 72853,
+    "single_cell_genes": 36601,
+    "single_cell_donors": 16,
+    "source_count_total": 1035249992,
+    "historical_expression_or_count_references_supplied": false,
+    "RMA_and_aggregation_recomputed": true,
+    "original_input_sha256_gate": "All nine exact"
+  },
+  "input_package_validation": {
+    "status": "PASS_PACKAGE_IDENTITY",
+    "files": 48
+  },
+  "syntax_checks": {
+    "Python_files": 16,
+    "R_files": 9
+  },
+  "guards": [
+    {
+      "test": "occupied_input_output",
+      "returncode": 2,
+      "expected_refusal": true
+    },
+    {
+      "test": "occupied_source_work",
+      "returncode": 2,
+      "expected_refusal": true
+    },
+    {
+      "test": "occupied_ITCM_output",
+      "returncode": 1,
+      "expected_refusal": true
+    },
+    {
+      "test": "missing_public_inputs",
+      "returncode": 1,
+      "expected_refusal": true
+    }
+  ],
+  "ITCM_validation": {
+    "prior_all_profile_fresh_reacquisition": 461,
+    "current_public_CLI_smoke_profiles": 1,
+    "response_exact": true,
+    "no_archived_payload_fallback": true
+  },
+  "prior_full_analysis": {
+    "bootstrap_draws": 2000,
+    "R_comparisons": 686,
+    "CSV_files": 60,
+    "NPZ_members": 43,
+    "rerun_in_public_packaging_stage": false
+  },
+  "initial_failures": [
+    "Windows drive-letter CEL filenames were incorrectly prefixed by affy celfile.path; corrected by supplying basenames and explicit CEL directory. Failed attempts retained privately."
+  ],
+  "limits": [
+    "Existing validated runtime reused, not a new environment installation",
+    "A fresh raw-source network download plus complete end-to-end execution was not performed as one invocation",
+    "Historical data selection and drug responses remain fixed; no new biological observations",
+    "No verified ITCM redistribution license; source payloads are excluded"
+  ]
+}

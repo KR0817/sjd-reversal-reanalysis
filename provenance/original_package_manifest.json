@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "code/compare_tables.py",
+      "bytes": 1859,
+      "sha256": "9b74f3c88a565afe052ed48f1a204d4093b1ac5f998f0305abcfcc10e5daa320"
+    },
+    {
+      "path": "code/downstream/code_sources.json",
+      "bytes": 3118,
+      "sha256": "fad9d4c381751f91c42b99d1204a7af24f95351c6817a92283982f483cfec9f0"
+    },
+    {
+      "path": "code/downstream/compare_models.R",
+      "bytes": 4739,
+      "sha256": "692ed3aa65c879739b55645fd806ed660187f4e9eafdff0508e6819b5a1d1134"
+    },
+    {
+      "path": "code/downstream/compare_outputs.py",
+      "bytes": 7810,
+      "sha256": "82e67d51d11592e13d56b3cd92f094c13c980339511d80b00cbc2232be1a1108"
+    },
+    {
+      "path": "code/downstream/derivation_sources.json",
+      "bytes": 475,
+      "sha256": "d52d19870e4824c90d434802dbc407c9c42a690acb85eb775f75a63d9b3c3d20"
+    },
+    {
+      "path": "code/downstream/derive_tables.py",
+      "bytes": 2110,
+      "sha256": "859f506a5a32b2b37f9075a3bcd98e779b6704a3b9db308a8fe31bb810f2b576"
+    },
+    {
+      "path": "code/downstream/README.md",
+      "bytes": 6987,
+      "sha256": "9f2fae1bdf95ef303dbee111bf8a6171ff8d68cfe2a801a8c98c374c5a7c1240"
+    },
+    {
+      "path": "code/downstream/run_downstream.py",
+      "bytes": 5943,
+      "sha256": "b3e0ab508debba6a64fbb0feca8173a4e550b75bcc574d6bfc7d01174382c34c"
+    },
+    {
+      "path": "code/downstream/snapshots/outputs/manuscript_v1/code/figures.R",
+      "bytes": 6843,
+      "sha256": "378fe21ab697146d38c2fce752a009b411f65541e6a0086b4a38522f2ef80cf8"
+    },
+    {
+      "path": "code/downstream/snapshots/work/publication_axis_v1/analyze.py",
+      "bytes": 9995,
+      "sha256": "9b694e1a6cc043e73450a9b94157102f696e5b6304ad07f526f4d5a26e7710eb"
+    },
+    {
+      "path": "code/downstream/snapshots/work/publication_axis_v1/export_inputs.R",
+      "bytes": 1827,
+      "sha256": "a25e8d6702701d9bd95df6da281f2ded094d07b8ffbbe16359f90b5b8d14faec"
+    },
+    {
+      "path": "code/downstream/snapshots/work/publication_axis_v1/Tech-Spec.md",
+      "bytes": 2880,
+      "sha256": "3faa823bd8540c055837d8388f50eaa8e2ded04991c468c9aadc869bd87a7bfd"
+    },
+    {
+      "path": "code/downstream/snapshots/work/publication_bootstrap_v1/summarize_bootstrap.py",
+      "bytes": 8593,
+      "sha256": "be283786585a00dbebd540683b83506d6376efc7e5974941179452749634103e"
+    },
+    {
+      "path": "code/downstream/snapshots/work/publication_mixture_v1/analyze.py",
+      "bytes": 13737,
+      "sha256": "db39b9a463ff6f39d7e352f7d7d6269fad779cdce904ac34c03e23362762ce63"
+    },
+    {
+      "path": "code/downstream/snapshots/work/publication_mixture_v1/Tech-Spec.md",
+      "bytes": 5261,
+      "sha256": "9d4ecf7d8110d8882c79a47c48720cc3e139dbe5122d2d728afb78f1cfa849c0"
+    },
+    {
+      "path": "code/downstream/table_mapping.csv",
+      "bytes": 3636,
+      "sha256": "e06bc1d75481f1f26df0d10cdbd73b1391de7b2de538772715d6f9e8edd89e63"
+    },
+    {
+      "path": "code/prepare_bootstrap.R",
+      "bytes": 7956,
+      "sha256": "303be80d93e4c9c250da8d14e11939bd114f036e0633c58dd465c5635de5c5ec"
+    },
+    {
+      "path": "code/prepare_drugs.py",
+      "bytes": 645,
+      "sha256": "633ac0421fc3cf8347c1f171478db591c62ae6d9f0b317387e1c5406e74e5824"
+    },
+    {
+      "path": "code/refit_models.R",
+      "bytes": 2524,
+      "sha256": "ccb88b85b942e5c1cb5d16d04eb1cff898db9aa5ed4d34132bd3ff95f2c57485"
+    },
+    {
+      "path": "code/run_bootstrap.R",
+      "bytes": 6217,
+      "sha256": "ba476b97e762aeb589c7109d976376ba05d0827d98cea54186d04d9fbd249456"
+    },
+    {
+      "path": "environment/curl_build_dependency.json",
+      "bytes": 1177,
+      "sha256": "57a3e2a55959cbf9dc611161e116f8552f6fd6a5954ae9af1d8f8d9cb1cacba1"
+    },
+    {
+      "path": "environment/r_dependency_target.csv",
+      "bytes": 1353,
+      "sha256": "258d7b2b65a5e059f0113fdf382ec8ba72a12afe9f49e4778402fc00d8189a75"
+    },
+    {
+      "path": "environment/r_download_manifest.json",
+      "bytes": 54308,
+      "sha256": "8276c075e16007c0b088998fbbbc87db9e77ad818a917c5a3a2fdf087acf68ba"
+    },
+    {
+      "path": "environment/requirements-lock.txt",
+      "bytes": 576,
+      "sha256": "96c502791529258f6e3b78361f8bc6a25d76d7bd5beb3641a1a153b080ce0795"
+    },
+    {
+      "path": "inputs/discovery_expression.rds",
+      "bytes": 7432246,
+      "sha256": "dfe8c87a2adc3f3d687dd1ec0644905e4593d8fc577b968a9e273791a7b4705b"
+    },
+    {
+      "path": "inputs/discovery_samples.csv",
+      "bytes": 10089,
+      "sha256": "75ed7df23a84147d2d3288e6011354a037f4dad59a36d4d9661fc06f9d11726b"
+    },
+    {
+      "path": "inputs/donor_total_counts.tsv.gz",
+      "bytes": 802609,
+      "sha256": "0a913d1548d0149e590b9e2dd2541bbf6e8f129cdbdc50d27ca7287d7ad84aa3"
+    },
+    {
+      "path": "inputs/donor_type_counts.tsv.gz",
+      "bytes": 4626810,
+      "sha256": "e0c95ee565b2ffd3893fa1ce1a8f9a1cd39a240f237ce728450d0bcdf5c55655"
+    },
+    {
+      "path": "inputs/donor_type_samples.csv",
+      "bytes": 13823,
+      "sha256": "1e19d596edec7a81a2d1e8b6b9135f65029d8f9b222e0a6f4bf8f290f8042099"
+    },
+    {
+      "path": "inputs/drug_effects.csv.gz",
+      "bytes": 28580250,
+      "sha256": "76d49971d7c3c45067b8650f6f81be4a085b13fb6c8509868d3a340fb92186fb"
+    },
+    {
+      "path": "inputs/external_expression.rds",
+      "bytes": 2305320,
+      "sha256": "f51ef71a658677459a4ee5970bf471ac680fcb062132396748df6a904def873d"
+    },
+    {
+      "path": "inputs/external_samples.csv",
+      "bytes": 4540,
+      "sha256": "d258637b1843c07dc109759de7471d65d9f4adb7ba08e6c52239b5845d2469df"
+    },
+    {
+      "path": "inputs/historical_gene_lock.json",
+      "bytes": 209604,
+      "sha256": "2e40d77463ce93095861ff90cfebcb69750f9dfd56d684c0a46cd6161f5d574f"
+    },
+    {
+      "path": "provenance/disease_source_hashes.csv",
+      "bytes": 746,
+      "sha256": "d1eaa6306c21b3aed6087551c660ebdcd2c0412a0b20b0eaac6746c272761b05"
+    },
+    {
+      "path": "provenance/ITCM_461_record_manifest.csv",
+      "bytes": 141400,
+      "sha256": "daae08a966a9e76b426fa0cb96ecf4f22bf4a334def34ec9d937849e4a4c775f"
+    },
+    {
+      "path": "provenance/Prior_Connected_Reproduction_Report_CN.md",
+      "bytes": 4514,
+      "sha256": "4d6c3e4962aae2ade74729d27e9cc03af9db86e08cb15009d1c96c7470adcbb3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2408,
+      "sha256": "89e274569c3550aed3c0ebd625e3599c84e406a16824aeff8782ae2ea61057e7"
+    },
+    {
+      "path": "run.py",
+      "bytes": 4786,
+      "sha256": "595af624d8d4fa5bcbfab0b4a41262a3034d9b93cb8c09eef9130e98fa2caa8e"
+    },
+    {
+      "path": "source_lineage.json",
+      "bytes": 23835,
+      "sha256": "3eacfe3457e500957f5300bc98ec978a318fb2bf34610ee083dc977710203386"
+    },
+    {
+      "path": "Tech-Spec.md",
+      "bytes": 2737,
+      "sha256": "e2f424c0d5664e83485bb30ba01e5e6302d189df986a2aa9ef91c53302d27f78"
+    },
+    {
+      "path": "validation_reference/S01_transferability_intervals.csv",
+      "bytes": 6617,
+      "sha256": "abba8ec4057e69eb318d064c035e82059def79b2d285e0a3f131d16d36d57d1d"
+    },
+    {
+      "path": "validation_reference/S02_full_library_bootstrap_summary.csv",
+      "bytes": 3805197,
+      "sha256": "f71ca51b8069c46edd4ee600f18b2e4820d95059a4c15ada8e8351a9d24d9d1f"
+    },
+    {
+      "path": "validation_reference/S03_candidate_pair_vs_best_single.csv",
+      "bytes": 2140,
+      "sha256": "ae23c5f8c5b03be499d38581023fd0108dff6106d8868a445f4b3077338f0252"
+    },
+    {
+      "path": "validation_reference/S04_mixture_comparison_intervals.csv",
+      "bytes": 4081,
+      "sha256": "f8fe596bfeb5f54d8139f1aebfd176898378fe9440de97402c0d2e2ee6f06e45"
+    },
+    {
+      "path": "validation_reference/S05_mixture_candidate_changes.csv",
+      "bytes": 1994,
+      "sha256": "054527139cf2b992188351e706b54bc059051334fb67d26febe1847b92a2c380"
+    },
+    {
+      "path": "validation_reference/S06_RNA_support_coverage.csv",
+      "bytes": 2162,
+      "sha256": "7072cd3906edad37bb2c16a470367cc0b704dd22d211b37817aa509a72144520"
+    },
+    {
+      "path": "validation_reference/S07_reference_weight_amplification.csv",
+      "bytes": 49733,
+      "sha256": "53ddcaf59789f930cd8cf67a29d55e3efff65ed56c4f7b3e3552eefda907b7dd"
+    },
+    {
+      "path": "validation_reference/S08_axis_candidate_intervals.csv",
+      "bytes": 23737,
+      "sha256": "821de31eefe28909762baa699677399f0c2af337c8cd32f4877f55f7fd51ad08"
+    },
+    {
+      "path": "validation_reference/S09_all_label_tail_diagnostics.csv",
+      "bytes": 3377,
+      "sha256": "9025cf6aff32be774ff2462181b787d4b0a6da7849ef277f25aeb71dd2ab22b4"
+    },
+    {
+      "path": "validation_reference/S10_axis_ranking_intervals.csv",
+      "bytes": 2376,
+      "sha256": "71afe1bb20c49d5491a477faad1bca0335d1478e7b4b3df172e3fc449fa7e7ac"
+    },
+    {
+      "path": "validation_reference/S11_point_single_scores.csv",
+      "bytes": 155029,
+      "sha256": "3816a39f9c8d161f060eac4ec5944097840e847451df6585d5132ab3d62c57f7"
+    },
+    {
+      "path": "validation_reference/S12_catalpol_label_scores.csv.gz",
+      "bytes": 489464,
+      "sha256": "d04aa94eb391ef2bf7f66596e0657b62dc7bb68666091362edcb5bdfda668217"
+    },
+    {
+      "path": "validation_reference/S13_point_axis_decomposition.csv",
+      "bytes": 665281,
+      "sha256": "a02bc9656bf3d9530b549a7c0942f312a510cebafb69c91d38b1490a9ae11ee2"
+    },
+    {
+      "path": "validation_reference/S14_disease_axis_intervals.csv",
+      "bytes": 2836,
+      "sha256": "d98f08c3047896a7ee2b46d5db3fb5bdec0041e4d503e51c5f34c72b6ef6382f"
+    },
+    {
+      "path": "validation_reference/S15_mixture_candidate_intervals.csv",
+      "bytes": 9916,
+      "sha256": "a9cee95db0c9e82798c1aeaf34be53f7015cdf541414c0803ebb74908ba84a0f"
+    },
+    {
+      "path": "validation_reference/S16_mixture_full_library_intervals.csv",
+      "bytes": 1037292,
+      "sha256": "2cd788de5ade7cee6f33ee1ebbdba2b7967b146194fc8369db57e42db736f4ad"
+    },
+    {
+      "path": "validation_reference/S17_reference_shares.csv",
+      "bytes": 1691,
+      "sha256": "e9c8300fdf3e3afc7470c0ae99908dee7c4f10ee3f9cdbf01ad2cea97487dcc8"
+    },
+    {
+      "path": "validation_reference/S18_donor_type_cell_counts.csv",
+      "bytes": 1714,
+      "sha256": "eacf5a9f53328cf39659b70e5b53799420ed7ac198c3ed7059094bd167646ab7"
+    }
+  ],
+  "staging": [
+    {
+      "source": "inputs/discovery_samples.csv",
+      "target": "outputs/public_run_v1/GSE40611_sample_manifest_v1.csv"
+    },
+    {
+      "source": "inputs/external_samples.csv",
+      "target": "outputs/public_run_v2/GSE23117_sample_manifest_v1.csv"
+    },
+    {
+      "source": "inputs/discovery_expression.rds",
+      "target": "work/public_run_v1/derived/GSE40611_gene_expression.rds"
+    },
+    {
+      "source": "inputs/external_expression.rds",
+      "target": "work/public_run_v2/derived/GSE23117_fixed_gene_expression.rds"
+    },
+    {
+      "source": "inputs/donor_type_counts.tsv.gz",
+      "target": "outputs/public_run_v4/SG_pseudobulk_counts.tsv.gz"
+    },
+    {
+      "source": "inputs/donor_type_samples.csv",
+      "target": "outputs/public_run_v4/SG_pseudobulk_samples.csv"
+    },
+    {
+      "source": "inputs/donor_total_counts.tsv.gz",
+      "target": "outputs/public_run_v7/donor_total_counts.tsv.gz"
+    },
+    {
+      "source": "inputs/drug_effects.csv.gz",
+      "target": "work/publication_bootstrap_v1/drug_effects.csv.gz"
+    },
+    {
+      "source": "inputs/historical_gene_lock.json",
+      "target": "outputs/public_review_v9/itcm/common_library_lock.json"
+    },
+    {
+      "source": "code/prepare_bootstrap.R",
+      "target": "work/publication_bootstrap_v1/prepare_bootstrap.R"
+    },
+    {
+      "source": "code/run_bootstrap.R",
+      "target": "work/publication_bootstrap_v1/run_bootstrap.R"
+    },
+    {
+      "source": "code/prepare_drugs.py",
+      "target": "work/publication_bootstrap_v1/prepare_drugs.py"
+    }
+  ],
+  "entry": "frozen_preprocessed_inputs",
+  "draws": 2000,
+  "rights_status": "LOCAL_ONLY_UNRESOLVED_THIRD_PARTY_REDISTRIBUTION"
+}

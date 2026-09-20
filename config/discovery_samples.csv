@@ -1,0 +1,50 @@
+﻿sample_id,biological_subject_id,group,role,species,strain,sex,age,tissue,assay,batch,run_id,replicate_type,paired_sample_id,include_primary,exclusion_reason
+GSM997850,GSE40611_Control_1,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997851,GSE40611_Control_2,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997852,GSE40611_Control_3,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997853,GSE40611_Control_4,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997854,GSE40611_Control_5,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997855,GSE40611_Control_7,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997856,GSE40611_Control_8,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997857,GSE40611_Control_9,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997858,GSE40611_Control_10,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997859,GSE40611_Control_12,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,2,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997860,GSE40611_Control_13,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,2,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997861,GSE40611_Control_14,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,2,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997862,GSE40611_Control_15,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,2,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997863,GSE40611_Control_16,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997864,GSE40611_Control_17,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997865,GSE40611_Control_18,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997866,GSE40611_Control_19,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997867,GSE40611_Control_20,Control,original_author_control,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,false,Retained for prespecified separate secondary contrast
+GSM997868,GSE40611_pSS_1,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,true,
+GSM997869,GSE40611_pSS_2,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,true,
+GSM997870,GSE40611_pSS_3,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,true,
+GSM997871,GSE40611_pSS_4,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,true,
+GSM997872,GSE40611_pSS_5,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,true,
+GSM997873,GSE40611_pSS_6,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,true,
+GSM997874,GSE40611_pSS_7,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,true,
+GSM997875,GSE40611_pSS_8,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,true,
+GSM997876,GSE40611_pSS_9,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,true,
+GSM997877,GSE40611_pSS_10,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,1,unknown,biological,not_paired,true,
+GSM997878,GSE40611_Sicca_3,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,2,unknown,biological,not_paired,true,
+GSM997879,GSE40611_Sicca_4,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,2,unknown,biological,not_paired,true,
+GSM997880,GSE40611_Sicca_5,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,2,unknown,biological,not_paired,true,
+GSM997881,GSE40611_Sicca_6,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,2,unknown,biological,not_paired,true,
+GSM997882,GSE40611_Sicca_8,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
+GSM997883,GSE40611_Sicca_9,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
+GSM997884,GSE40611_Sicca_10,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
+GSM997885,GSE40611_Sicca_12,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
+GSM997886,GSE40611_Sicca_13,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
+GSM997887,GSE40611_Sicca_15,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
+GSM997888,GSE40611_Sicca_16,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
+GSM997889,GSE40611_Sicca_17,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
+GSM997890,GSE40611_Sicca_19,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
+GSM997891,GSE40611_Sicca_20,Sicca,symptomatic_comparator,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
+GSM997892,GSE40611_pSS_13,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,2,unknown,biological,not_paired,true,
+GSM997893,GSE40611_pSS_14,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,2,unknown,biological,not_paired,true,
+GSM997894,GSE40611_pSS_15,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,2,unknown,biological,not_paired,true,
+GSM997895,GSE40611_pSS_16,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,2,unknown,biological,not_paired,true,
+GSM997896,GSE40611_pSS_17,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
+GSM997897,GSE40611_pSS_18,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
+GSM997898,GSE40611_pSS_19,pSS,disease,Homo sapiens,not_applicable_human,unknown,unknown,parotid gland,Affymetrix HG-U133 Plus 2.0,3,unknown,biological,not_paired,true,
