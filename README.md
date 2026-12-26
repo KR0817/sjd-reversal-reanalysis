@@ -63,4 +63,4 @@ The historical filtering, annotations, fixed drug summaries, post-hoc design and
 
 Use the exact tagged release and commit rather than the moving default branch. The release title is **Sjogren disease transcriptomic reversal reanalysis: reproducible code v1.0.0**. No DOI is asserted until an archival service actually issues one. The GitHub account identifies the repository maintainer, not the manuscript author list.
 
-See `LICENSE_SCOPE.md` for the release-license status and the boundary between author-generated materials and third-party resources. Dataset citations are in `DATA_SOURCES.md`.
+The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) applies to the author-generated materials listed in [LICENSE_SCOPE.md](LICENSE_SCOPE.md). Third-party resources retain their own terms. Dataset citations are in `DATA_SOURCES.md`.
